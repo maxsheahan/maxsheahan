@@ -27,7 +27,6 @@ I write most of the tooling I use. These are the plugin sets I have installed an
 | City Walks workflow | The working kit behind the Wally Walks map, from drawing a landmark piece to deploying two sites | Private |
 | Docgen | A sourced brief on a person, and documents and PDFs that look designed rather than generated | `document-toolkit` |
 | YouTube | Shoot prep, a voiced preview before filming, a tighter edit from raw footage with checks before any render is handed over, camera and overlay parts, the editor's brief, and reading Studio afterward | `youtube-toolkit` |
-| News scoring | Two scales for how a news article is written, the method behind LITMUS | `news-scoring` |
 | Literary Engine | The book-writing engine behind the case study above, fronted by one launcher | Private |
 | MCP Apps | Takes an app from a one-page PRD to a tested Cloudflare Worker that runs inside a chat | Private |
 
